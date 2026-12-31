@@ -1,16 +1,60 @@
-## Hi there 👋
 
-<!--
-**chavhansakshi560-beep/chavhansakshi560-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Sakshi Chavhan 👋
 
-Here are some ideas to get you started:
+### 💻 Python & AI Developer | Computer Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a final-year Diploma Computer Engineering student passionate about software development, automation, and artificial intelligence.
+
+I enjoy building practical applications, exploring new technologies, and continuously improving my development skills.
+
+### 👩‍💻 About Me
+
+- 🎓 Final-year Diploma in Computer Engineering student.
+- 🐍 Interested in Python Development and AI-powered applications.
+- 🌐 Exploring Full-Stack Web Development.
+- ⚙️ Experience working on automation and software development projects.
+- 🌱 Always learning and improving my technical skills.
+- 💼 Interested in remote internship opportunities.
+
+### 🛠️ Tech Stack
+
+**Languages**
+- Python
+- JavaScript
+- HTML
+- CSS
+
+**Frameworks & Technologies**
+- React
+- Django
+- Flask
+
+**Database**
+- MySQL
+
+**Developer Tools**
+- Git
+- GitHub
+- VS Code
+
+**Areas of Interest**
+- Artificial Intelligence
+- Python Automation
+- Backend Development
+- Software Engineering
+
+### 🚀 Projects
+
+- File System Automation
+- Email Automation
+- Speech Recognition Assistant
+- EventHub
+
+### 📫 Let's Connect
+
+- GitHub: [@chavhansakshi560-beep](https://github.com/chavhansakshi560-beep)
+- LinkedIn: Add your LinkedIn profile here.
+
+---
+
+⭐ Building projects, learning technologies, and growing as a developer.
