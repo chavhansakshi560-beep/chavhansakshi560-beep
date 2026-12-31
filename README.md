@@ -1,192 +1,253 @@
-# Hi there, I'm Sakshi Chauhan! 👋
+\<!-- PROFILE HEADER -->
 
-### Full Stack Developer | Python & AI Enthusiast
+\<div align="center">
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=438DFF&width=600&lines=Building+Practical+Software+Solutions;Exploring+AI+%26+Automation;Learning+%2C+Building+%2C+Improving" alt="Typing introduction" />
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071426,50:174EA6,100:7628C9&text=SAKSHI%20CHAUHAN&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%7C%20PYTHON%20%26%20AI&descSize=15&descAlignY=62&animation=twinkling&stroke=438DFF&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:071426,50:174EA6,100:7628C9\&text=SAKSHI%20CHAUHAN\&fontColor=FFFFFF\&fontSize=48\&fontAlignY=42\&desc=FULL%20STACK%20DEVELOPER%20%7C%20PYTHON%20%26%20AI\&descSize=15\&descAlignY=62\&animation=twinkling\&stroke=438DFF\&strokeWidth=1)" width="100%" />
 
-I'm a final-year Diploma Computer Engineering student who enjoys building practical applications using Python, web technologies, and AI-powered tools.
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Software+%E2%9C%A8;Python+%7C+Full+Stack+Development;Exploring+AI+%26+Intelligent+Automation;Learning.+Building.+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=2800\&pause=900\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Software+%E2%9C%A8;Python+%7C+Full+Stack+Development;Exploring+AI+%26+Intelligent+Automation;Learning.+Building.+Innovating)." alt="Typing animation" /> \</a>
 
-I believe in learning by building, solving real-world problems, and continuously improving my development skills.
+\<br/>
 
----
+\<a href="[https://github.com/chavhansakshi560-beep](https://github.com/chavhansakshi560-beep)">
+\<img src="[https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/sakshi-chavhan-407b453a3/](https://www.linkedin.com/in/sakshi-chavhan-407b453a3/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:YOUR_EMAIL_HERE">
+\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-## 👩‍💻 About Me
+\<img src="[https://komarev.com/ghpvc/?username=chavhansakshi560-beep&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=chavhansakshi560-beep\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)" />
 
-- 🎓 Final-year Diploma student in Computer Engineering.
-- 💻 Interested in Full Stack Development and Software Engineering.
-- 🐍 Working with Python and exploring AI-powered applications.
-- 🌐 Building web applications using React and Django.
-- ⚙️ Experience with Python automation and database integration.
-- 🤝 Experienced in collaborative development and Scrum coordination.
-- 🌱 Continuously learning new technologies and development practices.
-- 💼 Open to remote software development and Python internship opportunities.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming languages" />
-</p>
-
-### Frameworks & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,django,flask" alt="Frameworks and technologies" />
-</p>
-
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="Database and developer tools" />
-</p>
-
-### Areas of Interest
-
-- Full Stack Web Development
-- Python Development
-- Artificial Intelligence Integration
-- Process Automation
-- Backend Development
-- Software Engineering
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+\<h2 align="center">✦ WHO AM I?\</h2>
 
-### 1. EventHub — Technical Events Management Platform
+\<table>
+\<tr>
+\<td width="60%" valign="top">
 
-**Tech Stack:** React · Vite · Django · Python
+### Hey, I'm Sakshi! 👋
 
-A web-based platform designed to connect students, event organizers, and administrators through a centralized technical events management system.
+I'm a final-year Diploma Computer Engineering student passionate about building software that solves practical problems.
 
-**My Contributions — Full Stack Developer**
+I enjoy combining programming, web technologies and AI to create useful applications.
 
-- Designed and developed responsive user interfaces.
-- Worked on frontend and backend integration.
-- Implemented user authentication and role-based authorization.
-- Developed admin dashboard functionality.
-- Worked on email-based password reset functionality.
-- Focused on responsive design and user experience.
+- 💻 Full Stack Development
+- 🐍 Python Programming
+- 🤖 AI-powered Applications
+- ⚡ Automation & Backend Development
+- 🎯 Focused on continuous improvement
+- 💼 Open to remote internship opportunities
 
-**Status:** 🚧 Currently Under Development
+\</td>
+\<td width="40%" align="center" valign="middle">
 
-🔗 [Explore EventHub](https://github.com/bhoomisapke/EventHub)
+\<img src="[https://skillicons.dev/icons?i=python,react,django,js,mysql,git&perline=3](https://skillicons.dev/icons?i=python,react,django,js,mysql,git\&perline=3)" />
 
----
+\<br/>\<br/>
 
-### 2. File System Automation
+**CURRENT FOCUS**
 
-**Tech Stack:** Python
+Building better applications and strengthening my software engineering skills.
 
-A Python-based automation project focused on simplifying file and folder management operations.
-
-**My Contributions**
-
-- Worked on Python-based file system automation.
-- Developed automation workflows.
-- Participated in project planning and task coordination.
-- Collaborated with team members during development.
-
-🔗 [Explore Internship Repository](https://github.com/infotechperseverance-cpu/Industrial_Training_2026)
+\</td>
+\</tr>
+\</table>
 
 ---
 
-### 3. Email Automation
+\<h2 align="center">⚡ TECH ARSENAL\</h2>
 
-**Tech Stack:** Python · MySQL · AI Integration
+\<div align="center">
 
-An email automation project focused on managing email workflows and exploring AI-assisted email generation.
+### PROGRAMMING
 
-**My Contributions**
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)" />
 
-- Worked on email automation functionality.
-- Explored MySQL database integration.
-- Worked with email drafts, contacts, and email history.
-- Explored AI-assisted email writing using Gemini.
+### FRAMEWORKS & DEVELOPMENT
 
----
+\<img src="[https://skillicons.dev/icons?i=react,vite,django,flask&theme=dark](https://skillicons.dev/icons?i=react,vite,django,flask\&theme=dark)" />
 
-### 4. Speech Recognition Assistant
+### DATABASES & TOOLS
 
-**Tech Stack:** Python · Speech Recognition
+\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode\&theme=dark)" />
 
-A Python-based assistant exploring voice-based interaction and automation.
+\<br/>
 
-**My Contributions**
+\<img src="[https://img.shields.io/badge/AI%20Integration-Exploring-7C3AED?style=flat-square](https://img.shields.io/badge/AI%20Integration-Exploring-7C3AED?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/REST%20APIs-Learning-2563EB?style=flat-square](https://img.shields.io/badge/REST%20APIs-Learning-2563EB?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Automation-Development-0891B2?style=flat-square](https://img.shields.io/badge/Automation-Development-0891B2?style=flat-square)" />
 
-- Worked on speech recognition functionality.
-- Explored voice-based application workflows.
-- Practiced Python application development.
+\</div>
 
 ---
 
-## 💼 Industrial Training Experience
+\<h2 align="center">🚀 PROJECTS THAT DEFINE MY JOURNEY\</h2>
 
-**Software Development Intern — Perseverance Infotech**
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**Team:** Genesis Team  
-**Responsibilities:** Scrum Master & Developer
+### 🌐 EventHub
 
-During my industrial training, I gained practical experience in software development, automation, teamwork, and project coordination.
+**Technical Events Management Platform**
 
-**Key Learning Areas:**
+A full-stack platform designed to connect students, organizers and administrators.
 
-- Python application development
-- File system automation
-- Speech recognition
-- Email automation
-- Git and GitHub collaboration
+**My role:** Full Stack Developer
+
+**Tech:** React · Vite · Django · Python
+
+- Responsive UI development
+- Authentication & authorization
+- Admin dashboard
+- Email-based password recovery
+
+\<a href="[https://github.com/bhoomisapke/EventHub](https://github.com/bhoomisapke/EventHub)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-438DFF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-438DFF?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)"/>
+
+\</td> \<td width="50%" valign="top">
+
+### ⚙️ File System Automation
+
+**Python Automation Application**
+
+A project focused on automating file and folder management operations.
+
+**My role:** Scrum Master & Developer
+
+**Tech:** Python · Git · GitHub
+
+- File management automation
+- Workflow development
+- Team coordination
+- Project planning and tracking
+
+\<a href="[https://github.com/infotechperseverance-cpu/Industrial_Training_2026](https://github.com/infotechperseverance-cpu/Industrial_Training_2026)">
+\<img src="[https://img.shields.io/badge/VIEW%20INTERNSHIP%20WORK-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20INTERNSHIP%20WORK-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### ✉️ Email Automation
+
+**Intelligent Email Workflow**
+
+A Python-based project exploring automated email management and AI-assisted writing.
+
+**Tech:** Python · MySQL · Gemini AI
+
+- Email workflow automation
 - Database integration
-- API integration
-- Scrum planning and task tracking
-- Collaborative software development
+- Draft and contact management
+- AI-assisted email generation
+
+\</td> \<td width="50%" valign="top">
+
+### 🎙️ Speech Recognition Assistant
+
+**Voice-Based Python Assistant**
+
+A project exploring speech recognition and voice-based application workflows.
+
+**Tech:** Python · Speech Recognition
+
+- Voice interaction
+- Speech recognition
+- Automation workflows
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## ⚡ My Development Approach
+\<h2 align="center">💼 INDUSTRIAL EXPERIENCE\</h2>
 
-- **Learn by Building:** I prefer practical implementation over learning concepts only theoretically.
-- **Problem Solving:** I enjoy finding simple and effective solutions to development challenges.
-- **Team Collaboration:** I value communication, planning, and working together.
-- **Continuous Improvement:** I regularly work on improving my coding and technical skills.
+\<div align="center">
 
----
+### SOFTWARE DEVELOPMENT INTERN
 
-## 🌱 Currently Learning
+**Perseverance Infotech | Genesis Team**
 
-- Advanced Python Development
-- Full Stack Web Development
-- AI Integration in Applications
-- Backend Development and APIs
-- Data Structures and Algorithms
-- Software Development Best Practices
+`SCRUM MASTER`   `DEVELOPER`
 
----
+\</div>
 
-## 🤝 Let's Connect
+My industrial training gave me practical exposure to collaborative software development and Python-based automation.
 
-I'm always interested in connecting with developers, learning from experienced professionals, and exploring software development opportunities.
-
-<p align="left">
-  <a href="https://github.com/chavhansakshi560-beep">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/sakshi-chavhan-407b453a3/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:chavhansakshi560@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+| Area          | Experience                                                 |
+| ------------- | ---------------------------------------------------------- |
+| Development   | Python applications and automation                         |
+| Projects      | File System Automation, Email Automation, Speech Assistant |
+| Collaboration | Git, GitHub and team workflows                             |
+| Coordination  | Scrum planning and task tracking                           |
+| Integration   | Databases and APIs                                         |
 
 ---
 
-<p align="center">
-  <i>"Building today, learning every day, and creating better solutions for tomorrow."</i>
-</p>
+\<h2 align="center">🧠 MY DEVELOPMENT MINDSET\</h2>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+\<div align="center">
+
+|          THINK         |            BUILD            |      IMPROVE     |
+| :--------------------: | :-------------------------: | :--------------: |
+| Understand the problem | Develop practical solutions | Refine and learn |
+
+I believe the best way to become a better developer is to keep building, experimenting and learning.
+
+\</div>
+
+---
+
+\<h2 align="center">🌱 CURRENTLY EXPLORING\</h2>
+
+\<div align="center">
+
+`Advanced Python` · `AI Integration` · `Full Stack Development` · `REST APIs` · `Data Structures & Algorithms` · `Software Engineering`
+
+\</div>
+
+---
+
+\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=chavhansakshi560-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=chavhansakshi560-beep\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=A78BFA\&text_color=C9D1D9)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chavhansakshi560-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=chavhansakshi560-beep\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=C9D1D9)" />
+
+\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=chavhansakshi560-beep&bg_color=0D1117&color=60A5FA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=chavhansakshi560-beep\&bg_color=0D1117\&color=60A5FA\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<h2 align="center">🤝 LET'S CONNECT & BUILD SOMETHING\</h2>
+
+\<div align="center">
+
+I'm always open to connecting with developers, collaborating on interesting projects and exploring internship opportunities.
+
+\<a href="[https://github.com/chavhansakshi560-beep](https://github.com/chavhansakshi560-beep)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/sakshi-chavhan-407b453a3/](https://www.linkedin.com/in/sakshi-chavhan-407b453a3/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:chavhansakshi560@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7628C9,50:174EA6,100:071426&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7628C9,50:174EA6,100:071426\&height=120\&section=footer)" width="100%" />
+
+**✦ Building today. Innovating tomorrow. ✦**
+
+\</div>
