@@ -53,7 +53,7 @@ I enjoy building practical applications, exploring new technologies, and continu
 ### 📫 Let's Connect
 
 - GitHub: [@chavhansakshi560-beep](https://github.com/chavhansakshi560-beep)
-- LinkedIn: Add your LinkedIn profile here.
+- LinkedIn: [https://www.linkedin.com/in/sakshi-chavhan-407b453a3]
 
 ---
 
